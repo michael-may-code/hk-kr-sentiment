@@ -1,0 +1,6 @@
+.env
+.env.*
+*.pem
+credentials.json
+token.json
+secrets.json
